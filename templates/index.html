@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phishing URL Detector | CyberShield</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="icon">🔐</div>
+
+        <h1>Phishing URL Detector</h1>
+
+        <p class="subtitle">
+            Check suspicious links before you click.
+            Stay safe online.
+        </p>
+
+        <section class="input-section">
+
+            <label for="urlInput">Enter Website URL</label>
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="https://www.google.com"
+                autocomplete="off"
+            >
+
+            <button type="button" id="analyseBtn">
+                Analyse URL
+            </button>
+
+        </section>
+
+        <section id="result" class="result hidden" aria-live="polite">
+
+            <h2 id="resultTitle"></h2>
+
+            <p id="resultMessage"></p>
+
+            <div id="analysisSection">
+                <h3>Analysis Details</h3>
+                <ul id="warningList"></ul>
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p class="footer">
+                CyberShield | Basic URL Security Analysis
+            </p>
+
+            <p class="disclaimer">
+                This is a basic educational checker.
+                It identifies warning signs only and cannot
+                guarantee that a URL is safe or malicious.
+                Use sample URLs only. Do not enter passwords
+                or personal information.
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>

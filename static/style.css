@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071426, #142b4a);
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 720px;
+    padding: 40px;
+    text-align: center;
+    background: #202d43;
+    border: 1px solid #344762;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #b9c8dc;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.input-section {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #536781;
+    border-radius: 8px;
+    background: #101e32;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4da3ff;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #1677e8, #399cff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.result {
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.result h2 {
+    margin-bottom: 10px;
+}
+
+.result p {
+    line-height: 1.6;
+}
+
+.result ul {
+    margin: 12px 0 0 20px;
+    line-height: 1.8;
+}
+
+.result h3 {
+    margin-top: 15px;
+}
+
+.safe {
+    background: #153d35;
+    border: 1px solid #2e9b72;
+}
+
+.danger {
+    background: #48252d;
+    border: 1px solid #d34c5b;
+}
+
+.error {
+    background: #493c20;
+    border: 1px solid #d6a640;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    margin-top: 30px;
+}
+
+.footer {
+    color: #8ebeff;
+    margin-bottom: 12px;
+}
+
+.disclaimer {
+    color: #aab8cb;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
